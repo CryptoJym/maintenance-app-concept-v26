@@ -1,0 +1,12 @@
+venv/
+.venv/
+.env
+.DS_Store
+app/.env
+app/backend/.venv/
+app/backend/logs/
+app/backend/data/*.db
+*.log
+node_modules/
+build/
+__pycache__

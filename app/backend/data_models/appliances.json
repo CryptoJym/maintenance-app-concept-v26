@@ -1,0 +1,58 @@
+{
+    "title": "appliances",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        },
+        "home_id": {
+            "type": "integer",
+            "description": "Associated home ID"
+        },
+        "category": {
+            "type": "string",
+            "description": "Appliance category (HVAC, Water Heater, Dishwasher, Washer, Dryer, Refrigerator, Solar Panels, Roofing, etc.)"
+        },
+        "brand": {
+            "type": "string",
+            "description": "Brand name"
+        },
+        "model": {
+            "type": "string",
+            "description": "Model number"
+        },
+        "purchase_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Purchase date"
+        },
+        "warranty_expiry": {
+            "type": "string",
+            "format": "date",
+            "description": "Warranty expiration date"
+        },
+        "warranty_document_key": {
+            "type": "string",
+            "description": "Object storage key for warranty document"
+        },
+        "manual_document_key": {
+            "type": "string",
+            "description": "Object storage key for manual document"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "category"
+    ]
+}

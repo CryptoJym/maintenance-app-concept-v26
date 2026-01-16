@@ -1,0 +1,202 @@
+[
+    {
+        "category": "Home",
+        "subcategory": "HVAC",
+        "task_name": "Replace HVAC Air Filter",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Turn off HVAC system\n2. Locate filter compartment (usually near return air duct)\n3. Remove old filter and note size\n4. Insert new filter with airflow arrow pointing toward duct\n5. Turn system back on",
+        "estimated_time": "15 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Home",
+        "subcategory": "HVAC",
+        "task_name": "Professional HVAC Service",
+        "frequency": "Annual",
+        "is_diy": false,
+        "diy_instructions": "",
+        "estimated_time": "1-2 hours",
+        "priority": "High"
+    },
+    {
+        "category": "Home",
+        "subcategory": "Plumbing",
+        "task_name": "Flush Water Heater",
+        "frequency": "Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Turn off power/gas to water heater\n2. Turn off cold water supply\n3. Connect garden hose to drain valve\n4. Open drain valve and hot water tap\n5. Drain until water runs clear\n6. Close valve, refill tank, restore power",
+        "estimated_time": "1 hour",
+        "priority": "Medium"
+    },
+    {
+        "category": "Home",
+        "subcategory": "Plumbing",
+        "task_name": "Check for Leaks",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Inspect under sinks for moisture\n2. Check toilet bases for water\n3. Look for ceiling stains\n4. Check water meter - if moving with all water off, you have a leak",
+        "estimated_time": "30 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Appliance",
+        "subcategory": "Dishwasher",
+        "task_name": "Clean Dishwasher Filter",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Remove bottom rack\n2. Twist and lift out filter assembly\n3. Rinse under hot water, scrub with soft brush\n4. Check spray arms for clogs\n5. Reinstall filter and rack",
+        "estimated_time": "20 minutes",
+        "priority": "Medium"
+    },
+    {
+        "category": "Appliance",
+        "subcategory": "Refrigerator",
+        "task_name": "Clean Refrigerator Coils",
+        "frequency": "Semi-Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Unplug refrigerator\n2. Locate coils (back or bottom)\n3. Vacuum dust with brush attachment\n4. Use coil brush for stubborn debris\n5. Plug back in",
+        "estimated_time": "30 minutes",
+        "priority": "Medium"
+    },
+    {
+        "category": "Appliance",
+        "subcategory": "Washer",
+        "task_name": "Clean Washing Machine",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Run empty hot water cycle with 2 cups white vinegar\n2. Wipe door seal and gasket\n3. Clean detergent dispenser\n4. Leave door open to air dry",
+        "estimated_time": "15 minutes",
+        "priority": "Medium"
+    },
+    {
+        "category": "Appliance",
+        "subcategory": "Dryer",
+        "task_name": "Clean Dryer Vent",
+        "frequency": "Quarterly",
+        "is_diy": true,
+        "diy_instructions": "1. Unplug dryer and pull away from wall\n2. Disconnect vent hose\n3. Use vent brush or vacuum to remove lint\n4. Clean exterior vent opening\n5. Reconnect and test",
+        "estimated_time": "45 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Home",
+        "subcategory": "Solar Panels",
+        "task_name": "Clean Solar Panels",
+        "frequency": "Semi-Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Early morning or evening (cool panels)\n2. Spray with hose to remove loose debris\n3. Use soft brush with soapy water\n4. Rinse thoroughly\n5. Check for damage or loose connections",
+        "estimated_time": "2 hours",
+        "priority": "Medium"
+    },
+    {
+        "category": "Home",
+        "subcategory": "Solar Panels",
+        "task_name": "Professional Solar Inspection",
+        "frequency": "Annual",
+        "is_diy": false,
+        "diy_instructions": "",
+        "estimated_time": "1-2 hours",
+        "priority": "Medium"
+    },
+    {
+        "category": "Home",
+        "subcategory": "Roofing",
+        "task_name": "Roof Inspection",
+        "frequency": "Semi-Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Use binoculars from ground (safer)\n2. Look for missing/damaged shingles\n3. Check for moss or algae growth\n4. Inspect flashing around chimneys\n5. Check gutters for shingle granules",
+        "estimated_time": "30 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Home",
+        "subcategory": "Roofing",
+        "task_name": "Clean Gutters",
+        "frequency": "Semi-Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Use sturdy ladder with spotter\n2. Remove debris by hand or scoop\n3. Flush with hose\n4. Check downspouts for clogs\n5. Inspect for damage or loose fasteners",
+        "estimated_time": "2-3 hours",
+        "priority": "High"
+    },
+    {
+        "category": "Vehicle",
+        "subcategory": "Engine",
+        "task_name": "Oil Change",
+        "frequency": "Quarterly",
+        "is_diy": true,
+        "diy_instructions": "1. Warm up engine, then turn off\n2. Jack up vehicle safely\n3. Drain old oil into pan\n4. Replace oil filter\n5. Add new oil per manual specs\n6. Check level with dipstick",
+        "estimated_time": "45 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Vehicle",
+        "subcategory": "Engine",
+        "task_name": "Replace Air Filter",
+        "frequency": "Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Open hood and locate air filter box\n2. Unclip or unscrew cover\n3. Remove old filter\n4. Insert new filter (check orientation)\n5. Replace cover and secure",
+        "estimated_time": "15 minutes",
+        "priority": "Medium"
+    },
+    {
+        "category": "Vehicle",
+        "subcategory": "Engine",
+        "task_name": "Replace Cabin Air Filter",
+        "frequency": "Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Locate cabin filter (usually behind glove box)\n2. Remove glove box or access panel\n3. Slide out old filter\n4. Insert new filter with airflow arrow correct\n5. Reinstall access panel",
+        "estimated_time": "20 minutes",
+        "priority": "Low"
+    },
+    {
+        "category": "Vehicle",
+        "subcategory": "Tires",
+        "task_name": "Rotate Tires",
+        "frequency": "Semi-Annual",
+        "is_diy": true,
+        "diy_instructions": "1. Check rotation pattern for your vehicle\n2. Loosen lug nuts before jacking\n3. Jack up vehicle and secure with stands\n4. Remove wheels and rotate per pattern\n5. Torque lug nuts to spec",
+        "estimated_time": "1 hour",
+        "priority": "High"
+    },
+    {
+        "category": "Vehicle",
+        "subcategory": "Tires",
+        "task_name": "Check Tire Pressure",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Check when tires are cold\n2. Find recommended PSI (door jamb sticker)\n3. Use pressure gauge on each tire\n4. Add or release air as needed\n5. Don't forget spare tire",
+        "estimated_time": "10 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Vehicle",
+        "subcategory": "Fluids",
+        "task_name": "Check All Fluids",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Engine oil - check dipstick\n2. Coolant - check reservoir when cold\n3. Brake fluid - check reservoir level\n4. Power steering - check reservoir\n5. Windshield washer - refill as needed",
+        "estimated_time": "15 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Home",
+        "subcategory": "General",
+        "task_name": "Test Smoke Detectors",
+        "frequency": "Monthly",
+        "is_diy": true,
+        "diy_instructions": "1. Press test button on each detector\n2. Listen for loud beep\n3. Replace batteries if chirping\n4. Replace entire unit if 10+ years old\n5. Clean dust from vents",
+        "estimated_time": "10 minutes",
+        "priority": "High"
+    },
+    {
+        "category": "Home",
+        "subcategory": "General",
+        "task_name": "Deep Clean Kitchen",
+        "frequency": "Weekly",
+        "is_diy": true,
+        "diy_instructions": "1. Clean appliance exteriors\n2. Wipe down cabinets and counters\n3. Clean sink and faucet\n4. Mop floors\n5. Take out trash and recycling",
+        "estimated_time": "1 hour",
+        "priority": "Medium"
+    }
+]

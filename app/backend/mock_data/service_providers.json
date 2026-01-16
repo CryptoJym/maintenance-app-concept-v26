@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Cool Breeze HVAC",
+        "category": "HVAC",
+        "phone": "(555) 123-4567",
+        "email": "service@coolbreezehvac.com",
+        "website": "https://coolbreezehvac.com",
+        "rating": 4.8,
+        "service_area": "Metro Area"
+    },
+    {
+        "name": "Perfect Temp Heating & Cooling",
+        "category": "HVAC",
+        "phone": "(555) 234-5678",
+        "email": "info@perfecttemp.com",
+        "website": "https://perfecttemp.com",
+        "rating": 4.6,
+        "service_area": "City Wide"
+    },
+    {
+        "name": "Pro Plumbing Solutions",
+        "category": "Plumbing",
+        "phone": "(555) 345-6789",
+        "email": "help@proplumbing.com",
+        "website": "https://proplumbing.com",
+        "rating": 4.9,
+        "service_area": "Metro Area"
+    },
+    {
+        "name": "Quick Fix Auto Repair",
+        "category": "Auto Repair",
+        "phone": "(555) 456-7890",
+        "email": "service@quickfixauto.com",
+        "website": "https://quickfixauto.com",
+        "rating": 4.7,
+        "service_area": "City Wide"
+    },
+    {
+        "name": "Elite Auto Service",
+        "category": "Auto Repair",
+        "phone": "(555) 567-8901",
+        "email": "contact@eliteauto.com",
+        "website": "https://eliteauto.com",
+        "rating": 4.5,
+        "service_area": "Metro Area"
+    },
+    {
+        "name": "Sunshine Solar Solutions",
+        "category": "Solar",
+        "phone": "(555) 678-9012",
+        "email": "info@sunshinesolar.com",
+        "website": "https://sunshinesolar.com",
+        "rating": 4.8,
+        "service_area": "State Wide"
+    },
+    {
+        "name": "Green Energy Solar",
+        "category": "Solar",
+        "phone": "(555) 789-0123",
+        "email": "service@greenenergysolar.com",
+        "website": "https://greenenergysolar.com",
+        "rating": 4.6,
+        "service_area": "Regional"
+    },
+    {
+        "name": "Top Tier Roofing",
+        "category": "Roofing",
+        "phone": "(555) 890-1234",
+        "email": "contact@toptierroofing.com",
+        "website": "https://toptierroofing.com",
+        "rating": 4.9,
+        "service_area": "Metro Area"
+    },
+    {
+        "name": "Reliable Roof Repair",
+        "category": "Roofing",
+        "phone": "(555) 901-2345",
+        "email": "info@reliableroof.com",
+        "website": "https://reliableroof.com",
+        "rating": 4.7,
+        "service_area": "City Wide"
+    },
+    {
+        "name": "Appliance Masters",
+        "category": "Appliance Repair",
+        "phone": "(555) 012-3456",
+        "email": "service@appliancemasters.com",
+        "website": "https://appliancemasters.com",
+        "rating": 4.8,
+        "service_area": "Metro Area"
+    }
+]

@@ -1,0 +1,48 @@
+{
+    "title": "maintenance_tasks",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "category": {
+            "type": "string",
+            "description": "Task category (Home, Appliance, Vehicle)"
+        },
+        "subcategory": {
+            "type": "string",
+            "description": "Specific subcategory (HVAC, Plumbing, Oil Change, etc.)"
+        },
+        "task_name": {
+            "type": "string",
+            "description": "Name of the maintenance task"
+        },
+        "frequency": {
+            "type": "string",
+            "description": "Frequency (Daily, Weekly, Monthly, Quarterly, Semi-Annual, Annual)"
+        },
+        "is_diy": {
+            "type": "boolean",
+            "description": "Whether task can be done DIY"
+        },
+        "diy_instructions": {
+            "type": "string",
+            "description": "Step-by-step DIY instructions"
+        },
+        "estimated_time": {
+            "type": "string",
+            "description": "Estimated time to complete"
+        },
+        "priority": {
+            "type": "string",
+            "description": "Priority level (High, Medium, Low)"
+        }
+    },
+    "required": [
+        "id",
+        "category",
+        "task_name",
+        "frequency"
+    ]
+}

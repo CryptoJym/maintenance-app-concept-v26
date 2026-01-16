@@ -1,0 +1,36 @@
+{
+    "title": "homes",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        },
+        "address": {
+            "type": "string",
+            "description": "Home address"
+        },
+        "square_footage": {
+            "type": "integer",
+            "description": "Square footage of the home"
+        },
+        "year_built": {
+            "type": "integer",
+            "description": "Year the home was built"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "address"
+    ]
+}

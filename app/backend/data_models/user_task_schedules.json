@@ -1,0 +1,55 @@
+{
+    "title": "user_task_schedules",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        },
+        "maintenance_task_id": {
+            "type": "integer",
+            "description": "Reference to maintenance_tasks"
+        },
+        "asset_type": {
+            "type": "string",
+            "description": "Type of asset (home, appliance, vehicle)"
+        },
+        "asset_id": {
+            "type": "integer",
+            "description": "ID of the associated asset"
+        },
+        "due_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Due date for the task"
+        },
+        "completed": {
+            "type": "boolean",
+            "description": "Whether task is completed"
+        },
+        "completed_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Completion timestamp"
+        },
+        "notes": {
+            "type": "string",
+            "description": "User notes"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "maintenance_task_id",
+        "due_date"
+    ]
+}

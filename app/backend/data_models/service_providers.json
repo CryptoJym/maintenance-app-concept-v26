@@ -1,0 +1,43 @@
+{
+    "title": "service_providers",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "name": {
+            "type": "string",
+            "description": "Service provider name"
+        },
+        "category": {
+            "type": "string",
+            "description": "Service category (HVAC, Plumbing, Auto Repair, Roofing, Solar, etc.)"
+        },
+        "phone": {
+            "type": "string",
+            "description": "Contact phone number"
+        },
+        "email": {
+            "type": "string",
+            "description": "Contact email"
+        },
+        "website": {
+            "type": "string",
+            "description": "Website URL"
+        },
+        "rating": {
+            "type": "number",
+            "description": "Average rating (0-5)"
+        },
+        "service_area": {
+            "type": "string",
+            "description": "Geographic service area"
+        }
+    },
+    "required": [
+        "id",
+        "name",
+        "category"
+    ]
+}
